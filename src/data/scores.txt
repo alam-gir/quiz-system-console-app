@@ -1,0 +1,3 @@
+quizId|userId|score|difficulty1|2|10|EASY
+1|2|10|EASY
+2|3|7|EASY

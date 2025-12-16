@@ -1,0 +1,4 @@
+id|username|password|role
+1|Admin|12345|ADMIN
+2|alamgir|12345|USER
+3|kazal|12345|USER

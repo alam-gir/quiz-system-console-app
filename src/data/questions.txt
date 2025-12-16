@@ -1,0 +1,53 @@
+id|difficulty|question|A|B|C|D|correct
+1|EASY|What does OOP stand for?|Object Oriented Programming|Open Online Program|Object Open Process|Only One Program|A
+2|EASY|Which language is primarily used for Android development?|Java|Python|C|Ruby|A
+3|EASY|Which keyword is used to create an object in Java?|new|class|this|object|A
+4|EASY|Which data type is used to store true or false values?|boolean|int|char|double|A
+5|EASY|Which symbol is used for single-line comments in Java?|//|/*|#|<!--|A
+6|EASY|Which company developed Java?|Sun Microsystems|Microsoft|Apple|Google|A
+7|EASY|Which method is the entry point of a Java program?|main()|start()|run()|init()|A
+8|EASY|Which keyword is used to inherit a class in Java?|extends|implements|inherits|super|A
+9|EASY|Which loop is guaranteed to execute at least once?|do-while|for|while|foreach|A
+10|EASY|Which access modifier makes a member visible everywhere?|public|private|protected|default|A
+11|MEDIUM|Which concept allows using the same method name with different parameters?|Method Overloading|Inheritance|Encapsulation|Abstraction|A
+12|MEDIUM|Which keyword is used to prevent inheritance in Java?|final|static|const|private|A
+13|MEDIUM|What is JVM?|Java Virtual Machine|Java Variable Method|Joint Virtual Memory|Java Visual Model|A
+14|MEDIUM|Which collection does not allow duplicate elements?|Set|List|ArrayList|Queue|A
+15|MEDIUM|Which keyword refers to the current object in Java?|this|super|self|current|A
+16|MEDIUM|Which principle hides internal implementation details?|Encapsulation|Inheritance|Polymorphism|Compilation|A
+17|MEDIUM|Which exception occurs when dividing by zero?|ArithmeticException|NullPointerException|IOException|ArrayException|A
+18|MEDIUM|Which class is the parent of all classes in Java?|Object|Main|System|Class|A
+19|MEDIUM|Which package contains Scanner class?|java.util|java.io|java.lang|java.awt|A
+20|MEDIUM|Which keyword is used to call parent class constructor?|super|this|parent|base|A
+21|HARD|Which OOP concept allows one object to take many forms?|Polymorphism|Encapsulation|Abstraction|Inheritance|A
+22|HARD|What is compile-time polymorphism?|Method Overloading|Method Overriding|Dynamic Binding|Inheritance|A
+23|HARD|Which memory area stores objects in Java?|Heap|Stack|Method Area|Register|A
+24|HARD|Which interface must be implemented to create a thread?|Runnable|Serializable|Cloneable|Comparable|A
+25|HARD|Which keyword is used to handle exceptions?|try|catch|throw|All of these|D
+26|HARD|What is abstraction?|Hiding implementation details|Using many forms|Reusing code|Binding data|A
+27|HARD|Which file stores bytecode in Java?|.class|.java|.exe|.jar|A
+28|HARD|Which collection class is synchronized?|Vector|ArrayList|HashSet|HashMap|A
+29|HARD|Which principle promotes loose coupling?|Abstraction|Encapsulation|Inheritance|Compilation|A
+30|HARD|Which method is called when an object is destroyed?|finalize()|delete()|destroy()|free()|A
+31|EASY|Which keyword is used to define a class in Java?|class|struct|define|object|A
+32|EASY|Which operator is used for comparison?|==|=|!=|<=|A
+33|EASY|Which data structure follows FIFO?|Queue|Stack|Tree|Graph|A
+34|EASY|Which loop is best when number of iterations is known?|for|while|do-while|foreach|A
+35|EASY|Which keyword stops a loop?|break|stop|exit|return|A
+36|MEDIUM|Which keyword makes a variable constant?|final|static|const|immutable|A
+37|MEDIUM|Which type of inheritance is not supported by Java classes?|Multiple|Single|Multilevel|Hierarchical|A
+38|MEDIUM|Which class is used for file reading?|FileReader|Scanner|PrintWriter|FileWriter|A
+39|MEDIUM|Which sorting algorithm has best average performance?|Quick Sort|Bubble Sort|Selection Sort|Insertion Sort|A
+40|MEDIUM|Which keyword is used to implement an interface?|implements|extends|interface|inherit|A
+41|HARD|Which data structure is used in recursion?|Stack|Queue|Array|Linked List|A
+42|HARD|Which concept binds data and methods together?|Encapsulation|Inheritance|Abstraction|Polymorphism|A
+43|HARD|Which Java feature ensures platform independence?|JVM|JDK|JRE|Compiler|A
+44|HARD|Which access modifier allows access within same package only?|default|private|public|protected|A
+45|HARD|Which algorithm uses divide and conquer?|Merge Sort|Bubble Sort|Linear Search|Selection Sort|A
+46|HARD|Which exception is unchecked?|NullPointerException|IOException|SQLException|FileNotFoundException|A
+47|HARD|Which keyword is used to create package?|package|import|namespace|module|A
+48|HARD|Which OOP concept is achieved using interfaces?|Abstraction|Encapsulation|Inheritance|Compilation|A
+49|HARD|Which data structure is best for BFS?|Queue|Stack|Tree|Array|A
+50|HARD|Which Java collection stores key-value pairs?|Map|List|Set|Queue|A
+51|EASY|What is the capital of Bangladesh ?|Barishal|Rajshahi|Kumilla|Dhaka|D
+52|EASY|What is the full form of EDU ( It's an university in Bangladesh ) ?|Education delta university|East Dominate University|East Delta University|Education Dominate University|C
